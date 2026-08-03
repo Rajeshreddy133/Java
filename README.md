@@ -75,7 +75,7 @@ Day 3	✔️
 
 Clone the repository:
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Rajeshreddy133/Java.git
 Open in your favorite IDE (VS Code / IntelliJ)
 Run Java files and explore solutions
 
