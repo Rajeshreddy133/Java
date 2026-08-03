@@ -21,16 +21,27 @@ The problems are organized based on topics:
  ┣ 📂 Arrays
  
  ┣ 📂 Numbers
+ 
  ┣ 📂 Collections
+ 
  ┣ 📂 Dynamic Programming
+ 
  ┣ 📂 Exception Handling
+ 
  ┣ 📂 File Handling
+ 
  ┣ 📂 MultiThreading
+ 
  ┣ 📂 Number Patterns
+ 
  ┣ 📂 Patterns
+ 
  ┣ 📂 OOPS
+ 
  ┣ 📂 Sorting
+ 
  ┣ 📂 Streams
+ 
  ┗ 📂 Strings
  
 🧠 Topics Covered
