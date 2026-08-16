@@ -14,7 +14,7 @@ public class HighestFrequencyPrintFirst {
             int freq1=hm.get(a);
             int freq2=hm.get(b);
             if(freq1!=freq2){
-                return freq2-freq2;
+                return freq2-freq1;
             }
             return b-a;
         });
