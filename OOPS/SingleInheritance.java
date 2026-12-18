@@ -10,6 +10,7 @@ class Person{
         System.out.println("Age :"+name);
     }
 }
+
 class Employee extends Person{
     double salary;
     public Employee(String name,int Age,double salary){
